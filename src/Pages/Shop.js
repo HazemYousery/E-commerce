@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import ProductList from '../components/ProductList';
+import  ProductList  from '../components/ProductList';
 import { mockProducts } from '../data/mockData';
 
 const Shop = () => {

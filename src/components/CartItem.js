@@ -1,5 +1,5 @@
 import React from 'react';
-import { useCart } from '../Context/CartContext';
+import { useCart } from '../Context/CartProvider';
 
 const CartItem = ({ item }) => {
   const { updateQuantity, removeFromCart } = useCart();

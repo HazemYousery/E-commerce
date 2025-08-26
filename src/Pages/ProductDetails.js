@@ -1,12 +1,12 @@
 import React from 'react';
 import { useParams } from 'react-router-dom';
-import { useCart } from '../Context/CartContext';
+import { useCart } from '../Context/CartProvider';
 import { mockProducts } from '../data/mockData';
 
 const ProductDetails = () => {
   const { id } = useParams();
   const { addToCart } = useCart();
-  const product = mockProducts.find(p => p.id === parseInt(id));
+  const product = mockProducts.find(p => p.id === Number(id));
 
   if (!product) {
     return <div>Product not found</div>;
